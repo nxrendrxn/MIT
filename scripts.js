@@ -15,7 +15,7 @@ tl.from(myText.chars, {
 tl.from(".rot",{
     x:-1000,
     opacity:0,
-    duration:0.5
+    duration:1
 },"<")
 
 tl.from(".rot",{
